@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — FieldNav</title>
+  <style>
+    :root {
+      --verde: #3a5a3a;
+      --creme: #f5efe0;
+      --texto: #222;
+      --cinza: #666;
+      --linha: #d8d3c4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--texto);
+      background: #fff;
+      line-height: 1.55;
+    }
+    header {
+      background: var(--verde);
+      color: var(--creme);
+      padding: 1.5rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+    header p {
+      margin: 0.3rem 0 0;
+      opacity: 0.85;
+      font-size: 0.95rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+    h2 {
+      color: var(--verde);
+      margin-top: 2rem;
+      border-bottom: 1px solid var(--linha);
+      padding-bottom: 0.3rem;
+      font-size: 1.2rem;
+    }
+    h3 {
+      margin-top: 1.2rem;
+      font-size: 1rem;
+    }
+    p, li { font-size: 0.97rem; }
+    ul { padding-left: 1.3rem; }
+    li { margin-bottom: 0.35rem; }
+    code {
+      background: var(--creme);
+      padding: 0.05rem 0.3rem;
+      border-radius: 3px;
+      font-size: 0.9em;
+    }
+    .resumo {
+      background: var(--creme);
+      border-left: 4px solid var(--verde);
+      padding: 0.9rem 1rem;
+      margin: 1.2rem 0;
+      border-radius: 4px;
+    }
+    .resumo strong { color: var(--verde); }
+    footer {
+      border-top: 1px solid var(--linha);
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      font-size: 0.85rem;
+      color: var(--cinza);
+      text-align: center;
+    }
+    a { color: var(--verde); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Política de Privacidade — FieldNav</h1>
+    <p>Última atualização: 21 de maio de 2026</p>
+  </header>
+
+  <main>
+    <div class="resumo">
+      <strong>Resumo:</strong> o FieldNav funciona <strong>totalmente offline</strong>.
+      O aplicativo <strong>não coleta, não transmite e não compartilha</strong> dados
+      pessoais. Todas as informações (localização, fotos, comentários, trajetos) ficam
+      armazenadas apenas no dispositivo do usuário, sob seu controle. Não há servidores,
+      não há contas de usuário, não há rastreamento, não há publicidade.
+    </div>
+
+    <h2>1. Quem somos</h2>
+    <p>
+      Esta política descreve como o aplicativo <strong>FieldNav</strong>
+      (identificador <code>com.fieldnav.app</code>) trata os dados gerados pelo seu uso.
+      O FieldNav é desenvolvido e mantido por Maurício Sangiogo
+      (contato: <a href="mailto:mauriciosangiogo@gmail.com">mauriciosangiogo@gmail.com</a>),
+      Brasil.
+    </p>
+
+    <h2>2. Quais dados o aplicativo acessa</h2>
+    <p>
+      O FieldNav é uma ferramenta de uso em campo para visualizar mapas em PDF
+      georreferenciados (GeoPDF), marcar pontos de interesse e gravar trajetos.
+      Para isso, o aplicativo precisa acessar funções do seu dispositivo, descritas
+      a seguir.
+    </p>
+
+    <h3>2.1 Localização (GPS)</h3>
+    <ul>
+      <li><strong>O que é acessado:</strong> latitude, longitude, precisão,
+        altitude e velocidade fornecidas pelo GPS do aparelho.</li>
+      <li><strong>Para que serve:</strong> mostrar a sua posição sobre o mapa
+        em PDF, marcar pontos georreferenciados e gravar a linha de trajeto durante
+        deslocamentos em campo.</li>
+      <li><strong>Para onde vai:</strong> a posição é processada localmente, em
+        memória, e os pontos/trajetos que você optar por salvar ficam armazenados
+        apenas no armazenamento interno do próprio dispositivo. <strong>Nada é
+        enviado para servidores nem para terceiros pelo aplicativo.</strong></li>
+      <li><strong>Localização em segundo plano:</strong> ao gravar um trajeto, o
+        aplicativo mantém um serviço de primeiro plano (notificação visível
+        "FieldNav — gravando trajeto") para que o GPS continue funcionando mesmo
+        com a tela apagada. Isso é necessário para o uso pretendido — caminhadas
+        e deslocamentos em vistoria.</li>
+    </ul>
+
+    <h3>2.2 Câmera e fotos</h3>
+    <ul>
+      <li><strong>O que é acessado:</strong> a câmera (apenas quando o usuário
+        toca em "anexar foto") e/ou a galeria de imagens do dispositivo.</li>
+      <li><strong>Para que serve:</strong> permitir anexar uma foto ao ponto
+        marcado, como evidência de campo.</li>
+      <li><strong>Para onde vai:</strong> a foto é copiada para uma pasta privada
+        do aplicativo, dentro do próprio dispositivo. Não é enviada para servidores
+        pelo aplicativo.</li>
+    </ul>
+
+    <h3>2.3 Arquivos do dispositivo (PDF)</h3>
+    <ul>
+      <li><strong>O que é acessado:</strong> apenas os arquivos PDF que o usuário
+        seleciona explicitamente pelo seletor de arquivos do Android.</li>
+      <li><strong>Para que serve:</strong> abrir o mapa GeoPDF escolhido para
+        visualização e georreferenciamento.</li>
+      <li><strong>Para onde vai:</strong> o conteúdo dos PDFs é processado
+        localmente. O aplicativo não envia o conteúdo desses arquivos para fora do
+        dispositivo.</li>
+    </ul>
+
+    <h2>3. Compartilhamento (exportação)</h2>
+    <p>
+      O aplicativo oferece a função "Exportar" (KML/KMZ), que gera um arquivo
+      contendo os pontos, trajetos e fotos selecionados pelo usuário. Esse arquivo
+      é entregue ao menu de compartilhamento do próprio sistema operacional
+      (Android Share Sheet), e o destino — e-mail, Google Drive, WhatsApp, etc. —
+      é escolhido pelo usuário a cada exportação. O FieldNav, em si, não envia
+      esse arquivo a lugar nenhum.
+    </p>
+
+    <h2>4. Dados que NÃO são coletados</h2>
+    <p>O FieldNav <strong>não</strong> coleta, processa ou transmite:</p>
+    <ul>
+      <li>Dados de identificação pessoal (nome, e-mail, CPF, etc.).</li>
+      <li>Identificadores de publicidade ou de dispositivo (advertising ID).</li>
+      <li>Dados de uso, eventos, telemetria, crashes ou analytics.</li>
+      <li>Conteúdo de mensagens, contatos, agenda ou histórico de navegação.</li>
+      <li>Histórico de localização salvo na nuvem.</li>
+    </ul>
+    <p>
+      O aplicativo <strong>não contém anúncios</strong> e <strong>não integra
+      SDKs de terceiros</strong> para rastreamento, atribuição ou monetização.
+    </p>
+
+    <h2>5. Armazenamento e retenção</h2>
+    <p>
+      Pontos, trajetos e fotos ficam armazenados na área privada do aplicativo,
+      dentro do dispositivo. O usuário pode, a qualquer momento:
+    </p>
+    <ul>
+      <li>Excluir pontos ou trajetos individualmente, pelas telas de listagem.</li>
+      <li>Usar a opção "Limpar todos os pontos" para apagar todos os pontos e
+        suas fotos de uma vez.</li>
+      <li>Desinstalar o aplicativo — ao desinstalar, todos os dados gerados
+        pelo FieldNav são removidos pelo Android.</li>
+    </ul>
+
+    <h2>6. Permissões solicitadas pelo Android</h2>
+    <ul>
+      <li><code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code> —
+        GPS para mostrar posição e marcar pontos.</li>
+      <li><code>ACCESS_BACKGROUND_LOCATION</code> — gravar trajeto com a tela
+        apagada/celular no bolso.</li>
+      <li><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_LOCATION</code> —
+        manter a gravação de trajeto ativa em primeiro plano.</li>
+      <li><code>CAMERA</code> — capturar foto para anexar ao ponto (opcional).</li>
+      <li>Acesso a arquivos via seletor do sistema (SAF) — abrir GeoPDFs que o
+        usuário escolher.</li>
+    </ul>
+
+    <h2>7. Crianças</h2>
+    <p>
+      O FieldNav é uma ferramenta técnica destinada a uso profissional em campo
+      (fiscalização ambiental, vistorias, atividades de campo em geral) e não é
+      direcionado a crianças. Ainda assim, dado que não há qualquer coleta de
+      dados pessoais, o aplicativo não trata dados de menores de idade.
+    </p>
+
+    <h2>8. Direitos do titular (LGPD)</h2>
+    <p>
+      Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), o
+      titular tem direito a confirmação de tratamento, acesso, correção,
+      anonimização, portabilidade e eliminação dos dados. Como o FieldNav não
+      transmite nenhum dado para fora do dispositivo, esses direitos podem
+      ser exercidos pelo próprio usuário, diretamente no aplicativo, ao
+      excluir pontos/trajetos ou desinstalar o app. Em caso de dúvida, o
+      titular pode entrar em contato pelo e-mail abaixo.
+    </p>
+
+    <h2>9. Alterações nesta política</h2>
+    <p>
+      Esta política poderá ser atualizada para refletir mudanças no
+      aplicativo ou na legislação aplicável. A data da última revisão consta
+      no topo desta página. Alterações relevantes serão informadas nas
+      notas da versão.
+    </p>
+
+    <h2>10. Contato</h2>
+    <p>
+      Dúvidas, pedidos ou denúncias relacionados a esta política:
+      <a href="mailto:mauriciosangiogo@gmail.com">mauriciosangiogo@gmail.com</a>.
+    </p>
+
+    <footer>
+      FieldNav · com.fieldnav.app · &copy; Maurício Sangiogo
+    </footer>
+  </main>
+</body>
+</html>
