@@ -91,9 +91,11 @@
       <strong>Resumo:</strong> o FieldNav funciona <strong>offline</strong>.
       O aplicativo <strong>não coleta, não transmite e não compartilha</strong> dados
       pessoais. Todas as informações (localização, fotos, comentários, trajetos) ficam
-      armazenadas apenas no dispositivo do usuário, sob seu controle. O único uso de
-      internet é opcional: verificar e baixar atualizações dos mapas de estradas,
-      quando o usuário abre a tela correspondente. Não há contas de usuário, não há
+      armazenadas no dispositivo do usuário, sob seu controle — e, se o usuário mantiver
+      ativado o backup do Android, também na cópia de segurança da sua própria conta
+      Google, à qual o desenvolvedor não tem acesso. O FieldNav, por si, só usa a
+      internet para uma função opcional: verificar e baixar atualizações dos mapas de
+      estradas, quando o usuário abre a tela correspondente. Não há contas de usuário, não há
       rastreamento, não há publicidade.
     </div>
 
@@ -134,8 +136,10 @@
 
     <h3>2.2 Câmera e fotos</h3>
     <ul>
-      <li><strong>O que é acessado:</strong> a câmera (apenas quando o usuário
-        toca em "anexar foto") e/ou a galeria de imagens do dispositivo.</li>
+      <li><strong>O que é acessado:</strong> a foto tirada pelo aplicativo de
+        câmera do próprio Android (aberto apenas quando o usuário toca em "Tirar foto"
+        ao anexar foto) ou a imagem escolhida na galeria. O FieldNav não acessa a
+        câmera diretamente e não pede a permissão de câmera.</li>
       <li><strong>Para que serve:</strong> permitir anexar uma foto ao ponto
         marcado, como evidência de campo.</li>
       <li><strong>Para onde vai:</strong> a foto é copiada para uma pasta privada
@@ -180,6 +184,22 @@
       esse arquivo a lugar nenhum.
     </p>
 
+    <h2>3A. Cópias de segurança (backup)</h2>
+    <ul>
+      <li><strong>Backup manual:</strong> na tela "Backup e restauração", o
+        usuário pode gerar um arquivo .zip com seus pontos, fotos, trajetos e,
+        se quiser, os mapas em PDF. Como na exportação, o arquivo é entregue ao
+        menu de compartilhamento do Android e o destino é escolhido pelo usuário.
+        A restauração lê apenas o arquivo que o usuário selecionar.</li>
+      <li><strong>Backup automático do Android:</strong> o FieldNav permite que
+        o próprio Android inclua pontos, fotos e trajetos na cópia de segurança
+        do aparelho, guardada na conta Google do usuário (e transferida ao trocar
+        de celular). Esse serviço é do Android/Google, segue a configuração de
+        backup do aparelho e pode ser desativado em Configurações &gt; Google &gt;
+        Backup. Os mapas em PDF e os mapas de estradas não entram nessa cópia. O
+        desenvolvedor do FieldNav não tem acesso a esses dados.</li>
+    </ul>
+
     <h2>4. Dados que NÃO são coletados</h2>
     <p>O FieldNav <strong>não</strong> coleta, processa ou transmite:</p>
     <ul>
@@ -187,7 +207,9 @@
       <li>Identificadores de publicidade ou de dispositivo (advertising ID).</li>
       <li>Dados de uso, eventos, telemetria, crashes ou analytics.</li>
       <li>Conteúdo de mensagens, contatos, agenda ou histórico de navegação.</li>
-      <li>Histórico de localização salvo na nuvem.</li>
+      <li>Histórico de localização em servidores do desenvolvedor ou de
+        terceiros (a única cópia fora do aparelho é a do backup do Android na
+        conta Google do próprio usuário, item 3A).</li>
     </ul>
     <p>
       O aplicativo <strong>não contém anúncios</strong> e <strong>não integra
@@ -219,7 +241,9 @@
         gravando trajeto".</li>
       <li><code>INTERNET</code> — verificar e baixar atualizações dos mapas de
         estradas (opcional, item 2.4).</li>
-      <li><code>CAMERA</code> — capturar foto para anexar ao ponto (opcional).</li>
+      <li><code>WAKE_LOCK</code> — impedir que o processador do celular entre
+        em suspensão durante a gravação de trajeto, para que os pontos continuem
+        sendo registrados com a tela apagada.</li>
       <li>Acesso a arquivos via seletor do sistema (SAF) — abrir GeoPDFs que o
         usuário escolher.</li>
     </ul>
