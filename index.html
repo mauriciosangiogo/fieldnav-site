@@ -83,16 +83,18 @@
 <body>
   <header>
     <h1>Política de Privacidade — FieldNav</h1>
-    <p>Última atualização: 21 de maio de 2026</p>
+    <p>Última atualização: 6 de dezembro de 2026</p>
   </header>
 
   <main>
     <div class="resumo">
-      <strong>Resumo:</strong> o FieldNav funciona <strong>totalmente offline</strong>.
+      <strong>Resumo:</strong> o FieldNav funciona <strong>offline</strong>.
       O aplicativo <strong>não coleta, não transmite e não compartilha</strong> dados
       pessoais. Todas as informações (localização, fotos, comentários, trajetos) ficam
-      armazenadas apenas no dispositivo do usuário, sob seu controle. Não há servidores,
-      não há contas de usuário, não há rastreamento, não há publicidade.
+      armazenadas apenas no dispositivo do usuário, sob seu controle. O único uso de
+      internet é opcional: verificar e baixar atualizações dos mapas de estradas,
+      quando o usuário abre a tela correspondente. Não há contas de usuário, não há
+      rastreamento, não há publicidade.
     </div>
 
     <h2>1. Quem somos</h2>
@@ -152,6 +154,22 @@
         dispositivo.</li>
     </ul>
 
+    <h3>2.4 Atualizações dos mapas de estradas (internet)</h3>
+    <ul>
+      <li><strong>O que acontece:</strong> o aplicativo já vem com os mapas de
+        estradas de todos os estados. Somente quando o usuário abre a tela
+        "Estradas por estado", o aplicativo consulta pela internet se há dados
+        mais novos e, se o usuário pedir, baixa a atualização.</li>
+      <li><strong>O que é enviado:</strong> apenas o pedido do arquivo. Nenhum
+        dado pessoal, posição, ponto, trajeto ou foto é enviado. Como em qualquer
+        download, o servidor que hospeda os arquivos (GitHub, da empresa GitHub,
+        Inc.) recebe o endereço IP do aparelho e dados técnicos da conexão, tratados
+        conforme a política de privacidade do GitHub. O FieldNav não tem acesso a
+        esses registros.</li>
+      <li><strong>Se preferir não usar:</strong> basta não abrir essa tela; o
+        aplicativo continua funcionando normalmente, sem internet.</li>
+    </ul>
+
     <h2>3. Compartilhamento (exportação)</h2>
     <p>
       O aplicativo oferece a função "Exportar" (KML/KMZ), que gera um arquivo
@@ -193,10 +211,14 @@
     <ul>
       <li><code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code> —
         GPS para mostrar posição e marcar pontos.</li>
-      <li><code>ACCESS_BACKGROUND_LOCATION</code> — gravar trajeto com a tela
-        apagada/celular no bolso.</li>
       <li><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_LOCATION</code> —
-        manter a gravação de trajeto ativa em primeiro plano.</li>
+        manter a gravação de trajeto ativa com a tela apagada/celular no bolso
+        (a localização é usada apenas com o app aberto ou com a notificação de
+        gravação visível).</li>
+      <li><code>POST_NOTIFICATIONS</code> — exibir a notificação "FieldNav —
+        gravando trajeto".</li>
+      <li><code>INTERNET</code> — verificar e baixar atualizações dos mapas de
+        estradas (opcional, item 2.4).</li>
       <li><code>CAMERA</code> — capturar foto para anexar ao ponto (opcional).</li>
       <li>Acesso a arquivos via seletor do sistema (SAF) — abrir GeoPDFs que o
         usuário escolher.</li>
@@ -215,7 +237,7 @@
       Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), o
       titular tem direito a confirmação de tratamento, acesso, correção,
       anonimização, portabilidade e eliminação dos dados. Como o FieldNav não
-      transmite nenhum dado para fora do dispositivo, esses direitos podem
+      transmite dados pessoais para fora do dispositivo, esses direitos podem
       ser exercidos pelo próprio usuário, diretamente no aplicativo, ao
       excluir pontos/trajetos ou desinstalar o app. Em caso de dúvida, o
       titular pode entrar em contato pelo e-mail abaixo.
